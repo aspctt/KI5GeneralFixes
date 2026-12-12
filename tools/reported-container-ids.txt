@@ -91,6 +91,18 @@ GMC83Trunk
 GMC83LeftRack
 GMC83RightRack
 
+# '70 Oldsmobile Cutlass and '70 Buick GS/X 455, reported by a player, added 12.12.2026.
+CUT70Trunk
+CUT70Roofrack
+GS455Trunk
+GS455Roofrack
+
+# '92 Volkswagen Golf Mk2, reported by a player, added 12.12.2026. The trunk and parcel
+# shelf are in Specific Loot (KI5) too.
+GOLF2Trunk
+GOLF2ParcelShelf
+GOLF2Roofrack
+
 # '62 Daimler Ferret. FER62Trunk reported 07.09.2026, the rest from Specific Loot (KI5).
 FER62Trunk
 FER62Roofrack

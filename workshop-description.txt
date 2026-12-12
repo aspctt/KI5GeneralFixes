@@ -1,19 +1,18 @@
-[img]https://i.ibb.co/rK8yVgJz/Steam-Workshop-Description-Seperator.png[/img]
+[img]https://cdn.jsdelivr.net/gh/aspctt/aspctt-badges@main/assets/workshop-separator/description_112h.png[/img]
 
-A collection of fixes for bugs affecting KI5's vehicles, from engine level gaps that hit every car to problems on one specific vehicle.
+Fixes for bugs that affect KI5's vehicles as a whole, rather than one car at a time.
 
 [b]Build 42.20+. Singleplayer and multiplayer. Safe on an existing save. Load order does not matter.[/b]
 
 I wrote this for my own game and a friend's server. It is published in case it is useful to anyone else, not as a supported mod. I may read bug reports and I may fix things, but I am not promising to.
 
 
-[img]https://i.ibb.co/xtVSd8Kn/Steam-Workshop-Contents-Seperator.png[/img]
+[img]https://cdn.jsdelivr.net/gh/aspctt/aspctt-badges@main/assets/workshop-separator/contents_112h.png[/img]
 
 [b]What it fixes, in full:[/b]
 
 [list]
 [*][b]Stutter as a vehicle loads in[/b], and the [i]cannot get ID for container[/i] spam behind it. Affects every KI5 vehicle.
-[*][b]The '80 MAN KAT1 sinking into the ground[/b] and not coming back up. That vehicle only.
 [/list]
 
 That is the whole list. If a bug is not named above, this mod does not touch it. In particular it does [b]not[/b] fix missing wheels or other model problems, engine or fuel drain behaviour, or vanilla cars appearing where a KI5 one was expected. It adds no vehicles and replaces none.
@@ -27,23 +26,12 @@ It also means no loot table can target those containers at all. This registers e
 
 An engine gap rather than a KI5 one, so it covers any vehicle mod that hits it.
 
+There is no setting for this and it is always on. It changes nothing you can see and there is no reason to want it off.
+
 If you see [i]KI5 General Fixes: vehicle container 'X' is not registered[/i], that is a car I do not own, so its ids were never collected. Post the message and I can add it.
 
 
-[b]'80 MAN KAT1 sinking into the ground[/b]
-
-Loaded, the truck bottoms out its suspension, drops through the terrain and has no travel left to climb back out, so it stays sunk. This raises the suspension travel, which is what lets it come back up, along with the rest length, stiffness and damping so the extra travel does not just turn into a bounce.
-
-Credit for the numbers goes to a player who worked them out by driving it from Ekron to West Point fully loaded. They make the truck usable, not correct: wheel size and spacing are still off and only KI5 can fix those.
-
-Nothing of KI5's is edited or replaced. The change is applied to the script the game has already loaded, and it stands down on its own if KI5 ever touches the suspension themselves.
-
-[b]This one is off by default.[/b] Turn on [b]Fix the '80 MAN KAT1 sinking[/b] in the sandbox options, under KI5 General Fixes. It changes how a vehicle handles on one player's tuning rather than fixing something outright broken, and that is not a thing to do to your game uninvited. It is a server setting rather than a client one, because two people on the same server driving the same truck to different physics would be worse than either answer.
-
-The container id fix has no setting and is always on. It changes nothing you can see and there is no reason to want it off.
-
-
-[img]https://i.ibb.co/2wC3Ykd/Steam-Workshop-Compatibility-Seperator.png[/img]
+[img]https://cdn.jsdelivr.net/gh/aspctt/aspctt-badges@main/assets/workshop-separator/compatibility_112h.png[/img]
 
 　✓ [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3171167894]that DAMN Library[/url] (required, every KI5 vehicle needs it already)
 　✓ [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3740300378]KI5 Mini-fixes[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3457132019]Specific Loot (KI5)[/url]
@@ -53,14 +41,14 @@ The container id fix has no setting and is always on. It changes nothing you can
 No files from any other mod are bundled here.
 
 
-[img]https://i.ibb.co/d4CjJYgB/Steam-Workshop-Issues-Bugs-Seperator.png[/img]
+[img]https://cdn.jsdelivr.net/gh/aspctt/aspctt-badges@main/assets/workshop-separator/issues-bugs_112h.png[/img]
 
 Restart the game after enabling, reloading the save is not enough.
 
 If you do report something, say which vehicle, singleplayer or multiplayer, and include the console error. [url=https://github.com/aspctt/KI5GeneralFixes]GitHub[/url] or here. The mod id is [b]KI5GeneralFixes[/b].
 
 
-[img]https://i.ibb.co/Z63wG3cw/Steam-Workshop-Credits-Seperator.png[/img]
+[img]https://cdn.jsdelivr.net/gh/aspctt/aspctt-badges@main/assets/workshop-separator/credits_112h.png[/img]
 
 The vehicles are [url=https://steamcommunity.com/profiles/76561198030597952/myworkshopfiles/?appid=108600]KI5's[/url], and that DAMN Library with them. This mod would have nothing to do without them.
 

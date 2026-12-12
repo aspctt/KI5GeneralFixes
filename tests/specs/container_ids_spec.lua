@@ -93,6 +93,19 @@ Test("every declared id resolves to an item the game would register", function()
 	AssertTrue(Checked > 300, "expected the full set of ids, got " .. Checked)
 end)
 
+Test("the ids players reported for 1.0.10 are registered", function()
+	-- The Cutlass, GS/X and Golf are not installed where the script is generated, so only
+	-- reported-container-ids.txt puts them in. The F-350 ids arrived with a KI5 update.
+	for _, Id in ipairs({
+		"CUT70Trunk", "CUT70Roofrack", "GS455Trunk", "GS455Roofrack",
+		"GOLF2Trunk", "GOLF2ParcelShelf", "GOLF2Roofrack", "CHE70SideStorage",
+		"F3502TrunkA", "F3502SideStorageLFA", "F3502SideStorageLMA", "F3502SideStorageLRA",
+		"F3502SideStorageRFA", "F3502SideStorageRMA", "F3502SideStorageRRA"
+	}) do
+		AssertNotNil(getScriptManager():getItem("KI5GF." .. Id), Id .. " is not registered")
+	end
+end)
+
 Test("the declared items are hidden from the browser and from foraging", function()
 	local Item = getScriptManager():getItem("KI5GF.LS400Trunk")
 	AssertNotNil(Item, "LS400Trunk should be covered")
@@ -201,7 +214,7 @@ Test("a missing id also reports what the module actually holds", function()
 	AssertNotNil(Line, "no summary was printed alongside the missing id")
 	AssertContains(Line, "of them containers", "the summary should count container items")
 	AssertFalse(string.find(Line, "holds 0 item(s)", 1, true),
-		"the module should not be empty, the generated script declares 371 items")
+		"the module should not be empty, the generated script declares hundreds of items")
 end)
 
 Test("the summary is printed once however many ids are missing", function()

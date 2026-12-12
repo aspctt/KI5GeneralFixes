@@ -32,8 +32,8 @@ The half nobody sees: a container selector matches on that same id, so at -1 no 
 table can target these containers at all.
 
 Preprocess does register every item script whose ItemType is `CONTAINER`, by bare name,
-which is the one registration path a mod can reach. The fix is a generated script of 371
-minimal container items, one per missing id, marked `Hidden` so they stay out of the
+which is the one registration path a mod can reach. The fix is a generated script of over
+four hundred minimal container items, one per missing id, marked `Hidden` so they stay out of the
 item browser and out of foraging. None is in any loot table or recipe, so none can spawn,
 and registering a name changes nothing about what a container receives.
 

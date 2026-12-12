@@ -400,6 +400,14 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item CAM69RoofrackNomad
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item CAM69Trunk
 	{
 		ItemType = base:container,
@@ -824,6 +832,22 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item CUT70Roofrack
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item CUT70Trunk
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item CVPI92Gunrack
 	{
 		ItemType = base:container,
@@ -1200,7 +1224,23 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item F3502SideStorageLFA
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item F3502SideStorageLM
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502SideStorageLMA
 	{
 		ItemType = base:container,
 		Weight = 1.0,
@@ -1216,7 +1256,23 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item F3502SideStorageLRA
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item F3502SideStorageLT
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502SideStorageLeft
 	{
 		ItemType = base:container,
 		Weight = 1.0,
@@ -1232,7 +1288,23 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item F3502SideStorageRFA
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item F3502SideStorageRM
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502SideStorageRMA
 	{
 		ItemType = base:container,
 		Weight = 1.0,
@@ -1248,6 +1320,14 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item F3502SideStorageRRA
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item F3502SideStorageRT
 	{
 		ItemType = base:container,
@@ -1256,7 +1336,55 @@ module KI5GF
 		Hidden = true,
 	}
 
+	item F3502SideStorageRight
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
 	item F3502Trunk
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502TrunkA
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502TrunkB
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502TrunkD
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502TrunkF
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item F3502TrunkW
 	{
 		ItemType = base:container,
 		Weight = 1.0,
@@ -1593,6 +1721,46 @@ module KI5GF
 	}
 
 	item GNX87Trunk
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item GOLF2ParcelShelf
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item GOLF2Roofrack
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item GOLF2Trunk
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item GS455Roofrack
+	{
+		ItemType = base:container,
+		Weight = 1.0,
+		Capacity = 1,
+		Hidden = true,
+	}
+
+	item GS455Trunk
 	{
 		ItemType = base:container,
 		Weight = 1.0,
